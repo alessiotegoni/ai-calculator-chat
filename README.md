@@ -1,6 +1,6 @@
 # AI Calculator Chat
 
-Chat da terminale con un agente **LangChain** che può chiamare due funzioni Python (tool): una somma due numeri, l'altra saluta l'utente. È un primo esperimento sul tool use, cioè sul far decidere al modello quando usare una funzione.
+Chat da terminale con un agente **LangChain** che può chiamare due funzioni Python (tool): una somma due numeri, l'altra saluta l'utente. È un esercizio di studio, il primo sul tool use, cioè sul far decidere al modello quando usare una funzione.
 
 ## Cosa mostra
 
